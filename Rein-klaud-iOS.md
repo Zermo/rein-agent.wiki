@@ -21,6 +21,9 @@ address with a private address on that host:
 rein serve --mobile --host 192.168.50.12 --port 4318
 ```
 
+The mobile default is port `4318`; `--port 0` explicitly requests an ephemeral
+test port.
+
 Rein prints the gateway URL and the private file containing its reusable
 bearer token. The token file is readable only by the local user. Keep that
 terminal or service running while using the mobile app.
@@ -28,6 +31,8 @@ terminal or service running while using the mobile app.
 On a LAN, tap **Find Rein nearby** in the app. Discovery is user initiated and
 uses the `_rein-klaud._tcp` Bonjour service; it does not scan the subnet. Enter
 the address manually when Bonjour cannot cross a mesh network.
+On Linux, also enter the printed URL for a scoped link-local IPv6 bind because
+Avahi cannot advertise an address containing `%interface`.
 
 Use plain HTTP only for a private numeric IP, a scoped link-local IPv6 address,
 or a `.local` name. Use HTTPS for every other DNS or mesh name. When a reverse
