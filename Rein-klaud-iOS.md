@@ -74,5 +74,12 @@ variable when archiving. Release metadata and the App Store Connect CLI upload
 script live under `apps/klaud-ios/AppStore`; account identifiers and signing
 credentials stay outside the repository.
 
+## Support
+
+For app issues, setup help, feedback, or feature requests, use the public
+[Rein support issue tracker](https://github.com/Zermo/rein-agent/issues/new).
+Include the Rein version and iOS version, but never paste a bearer token, API
+key, private host address, or raw session export.
+
 Read the [rein-klaʊd privacy page](https://github.com/Zermo/rein-agent/wiki/Rein-klaud-privacy)
 or return to [Install](https://github.com/Zermo/rein-agent/wiki/Install).
